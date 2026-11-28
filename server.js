@@ -105,6 +105,7 @@ app.get('/validation-key.txt', (req, res) => {
   fs.existsSync(f) ? res.sendFile(f) : res.status(404).end();
 });
 app.get('/healthz', (req, res) => res.send('ok'));
+app.get('/logo.png', (req, res) => res.sendFile(path.join(__dirname, 'logo.png')));
 
 app.get('/privacy', (req, res) => res.sendFile(path.join(__dirname, 'privacy.html')));
 app.get('/terms', (req, res) => res.sendFile(path.join(__dirname, 'terms.html')));
